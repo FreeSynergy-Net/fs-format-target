@@ -1,0 +1,23 @@
+[package]
+name = "fs-format-target"
+description = "The one target text of FreeSynergy commands (fs:module.word, fs:object/kind/id, fs:program/name, fs:workflow/name) and its parameters: parse and write, syntax only"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+repository.workspace = true
+publish.workspace = true
+readme = "README.md"
+
+[dependencies]
+fs-core-format.workspace = true
+fs-format-synonyms.workspace = true
+fs-core-command.workspace = true
+fs-core-value.workspace = true
+
+[dev-dependencies]
+
+
+[lints]
+workspace = true
